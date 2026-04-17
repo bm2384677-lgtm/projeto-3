@@ -1,0 +1,88 @@
+.Calculator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+
+    padding: 30px;
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.25);
+    border: 1px solid rgba(255, 215, 0, 0.3);
+
+    width: 300px;
+}
+
+.Calculator h2 {
+    margin-bottom: 15px;
+    font-weight: 400;
+    color: #c9a400;
+    letter-spacing: 1px;
+}
+
+.display {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #fff9db;
+    color: #5a4a00;
+
+    font-size: 1.2rem;
+    text-align: right;
+}
+
+/* GRID DOS BOTÕES */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+
+    background: #ffe680;
+    color: #5a4a00;
+
+    font-size: 1.2rem;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+button:hover {
+    background: #ffdb4d;
+    transform: scale(1.05);
+}
+
+/* Clique */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Botões especiais */
+button:nth-child(15) { /* = */
+    background: #ffd633;
+    font-weight: bold;
+}
+
+button:nth-child(16) { /* C */
+    background: #ffb84d;
+}
